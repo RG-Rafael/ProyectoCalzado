@@ -8,6 +8,8 @@ public class Principal {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 
+		System.out.println("Hola mundo");
+		System.out.println("Tienes un 100");
 		// Declarar los objetos
 		Zapatos zapato = new Zapatos("Nike", 3500, 27.5f);
 		Zapatos zapato2 = new Zapatos("Adidas", 2500, 25);
